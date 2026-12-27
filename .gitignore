@@ -1,0 +1,34 @@
+# Dependencies (diunduh ulang lewat `npm install`, jangan di-upload ke Git)
+node_modules/
+
+# Hasil build produksi (dibuat ulang lewat `npm run build`)
+dist/
+dist-ssr/
+
+# File environment & kunci rahasia lokal
+.env
+.env.*
+!.env.example
+*.local
+
+# Log error / proses
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Pengaturan editor / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# File bawaan sistem operasi
+.DS_Store
+Thumbs.db
